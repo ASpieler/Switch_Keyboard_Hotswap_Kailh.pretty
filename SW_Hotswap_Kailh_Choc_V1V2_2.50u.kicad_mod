@@ -1,4 +1,4 @@
-(footprint "SW_Hotswap_Kailh_Choc_V1V2_2.50u" (version 20221018) (generator pcbnew)
+(module "SW_Hotswap_Kailh_Choc_V1V2_2.50u" (version 20221018) (generator pcbnew)
   (layer "F.Cu")
   (descr "Kailh Choc keyswitch V1V2 CPG1350 V1 CPG1353 V2 Hotswap Keycap 2.50u")
   (tags "Kailh Choc Keyswitch Switch CPG1350 V1 CPG1353 V2 Hotswap Cutout Keycap 2.50u")
